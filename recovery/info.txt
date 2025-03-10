@@ -1,0 +1,14 @@
+base address: 0x3fff8000
+board name: SRPVI27A008
+cmdline: bootopt=64S3,32N2,64N2 loop.max_part=7
+dtb offset: 0x07c88000
+header version: 2
+image type: AOSP
+kernel offset: 0x00008000
+original size: 83886080
+os version: 12.0.0
+page size: 4096
+ramdisk compression: lz4-l
+ramdisk offset: 0x26f08000
+sigtype: AVBv2
+tags offset: 0x07c88000

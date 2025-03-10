@@ -1,0 +1,23 @@
+####################################
+# from generate-common-build-props
+# These properties identify this partition image.
+####################################
+ro.product.bootimage.brand=samsung
+ro.product.bootimage.device=a24
+ro.product.bootimage.manufacturer=samsung
+ro.product.bootimage.model=SM-A245F
+ro.product.bootimage.name=a24nsxx
+ro.bootimage.build.date=Tue Dec  3 14:35:30 KST 2024
+ro.bootimage.build.date.utc=1733204130
+ro.bootimage.build.fingerprint=samsung/a24nsxx/a24:12/SP1A.210812.016/A245FXXU8CXL1:user/release-keys
+ro.bootimage.build.id=SP1A.210812.016
+ro.bootimage.build.tags=release-keys
+ro.bootimage.build.type=user
+ro.bootimage.build.version.incremental=A245FXXU8CXL1
+ro.bootimage.build.version.release=12
+ro.bootimage.build.version.release_or_codename=12
+ro.bootimage.build.version.sdk=31
+# Auto-added by post_process_props.py
+persist.sys.usb.config=mtp
+# end of file
+
